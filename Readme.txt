@@ -8,4 +8,4 @@ License: https://bootstrapmade.com/license/
 
 Icon: Apex Legends
 
-**Backend deployed on AWS API Gateway using Lambda functions**
+**Used to have a backend deployed on AWS API Gateway using Lambda functions**
