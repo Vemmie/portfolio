@@ -35,26 +35,115 @@ document.addEventListener("DOMContentLoaded", () => {
     window.setTimeout(step, 1600);
   }
 
-  // Active section highlight in sidebar nav
-  const sections = document.querySelectorAll("main section[id]");
+  // Active section highlight in sidebar nav (click-safe + bottom-of-page fallback)
+  const sections = Array.from(document.querySelectorAll("main section[id]"));
   const navLinks = document.querySelectorAll(".side-nav .nav-link");
+  const sectionJumpLinks = document.querySelectorAll('.side-nav .nav-link, .ls-output a[href^="#"]');
 
   if (sections.length && navLinks.length) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = entry.target.getAttribute("id");
-            navLinks.forEach((link) => {
-              link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
-            });
-          }
-        });
-      },
-      { rootMargin: "-25% 0px -60% 0px" }
-    );
+    let lockedId = null;
+    let isProgrammaticScroll = false;
+    let settledScrollY = window.scrollY;
+    let settleTimer = null;
 
-    sections.forEach((section) => observer.observe(section));
+    const setActiveLink = (id) => {
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+      });
+    };
+
+    const finishProgrammaticScroll = () => {
+      isProgrammaticScroll = false;
+      settledScrollY = window.scrollY;
+    };
+
+    const scheduleProgrammaticSettle = (delayMs) => {
+      window.clearTimeout(settleTimer);
+      settleTimer = window.setTimeout(finishProgrammaticScroll, delayMs);
+    };
+
+    const releaseClickLock = () => {
+      if (!lockedId) return;
+      lockedId = null;
+      isProgrammaticScroll = false;
+      window.clearTimeout(settleTimer);
+    };
+
+    sectionJumpLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        const href = link.getAttribute("href");
+        if (!href || !href.startsWith("#")) return;
+        const targetId = href.slice(1);
+        if (!sections.some((section) => section.id === targetId)) return;
+
+        lockedId = targetId;
+        isProgrammaticScroll = true;
+        setActiveLink(targetId);
+        scheduleProgrammaticSettle(900);
+      });
+    });
+
+    const updateActiveSection = () => {
+      if (lockedId) {
+        if (isProgrammaticScroll) {
+          scheduleProgrammaticSettle(150);
+          setActiveLink(lockedId);
+          return;
+        }
+        if (Math.abs(window.scrollY - settledScrollY) <= 4) {
+          setActiveLink(lockedId);
+          return;
+        }
+        lockedId = null;
+      }
+
+      if (window.scrollY <= 2) {
+        setActiveLink(sections[0].id);
+        return;
+      }
+
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+
+      if (atBottom) {
+        setActiveLink(sections[sections.length - 1].id);
+        return;
+      }
+
+      const scrollPaddingTop =
+        parseFloat(window.getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+      const triggerY = Math.max(window.innerHeight * 0.42, scrollPaddingTop + 24);
+      const funTriggerY = Math.max(window.innerHeight * 0.62, triggerY);
+      const lastSectionId = sections[sections.length - 1].id;
+
+      let activeId = sections[0].id;
+      for (const section of sections) {
+        if (section.id === lastSectionId) continue;
+        const threshold = section.id === "fun" ? funTriggerY : triggerY;
+        if (section.getBoundingClientRect().top <= threshold) {
+          activeId = section.id;
+        }
+      }
+
+      setActiveLink(activeId);
+    };
+
+    let ticking = false;
+    const onScrollOrResize = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(() => {
+          updateActiveSection();
+          ticking = false;
+        });
+      }
+    };
+
+    window.addEventListener("wheel", releaseClickLock, { passive: true });
+    window.addEventListener("touchstart", releaseClickLock, { passive: true });
+    window.addEventListener("scroll", onScrollOrResize, { passive: true });
+    window.addEventListener("resize", onScrollOrResize, { passive: true });
+    updateActiveSection();
   }
 
   // Graceful FT monogram fallback if local portrait image is missing

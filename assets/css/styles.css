@@ -465,18 +465,18 @@ img {
    Main Spec-Sheet Column
    ========================================================================== */
 .content {
-  padding: 44px 0 48px;
+  padding: 44px 0 64px;
   border-left: 1px solid var(--rule);
   padding-left: 56px;
 }
 
 .sheet-section {
-  padding-bottom: 32px;
+  padding-bottom: 44px;
 }
 
 .sheet-section:last-of-type {
   padding-bottom: 0;
-  margin-bottom: 24px;
+  margin-bottom: 36px;
 }
 
 /* Distinct section break between major spec blocks */
@@ -484,7 +484,7 @@ img {
   display: flex;
   align-items: center;
   gap: 14px;
-  margin: 0 0 32px;
+  margin: 0 0 40px;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.08em;
@@ -703,12 +703,12 @@ img {
 
   .content {
     border-left: none;
-    padding: 0 0 40px;
+    padding: 0 0 48px;
   }
 
   .mobile-only-divider {
     display: flex;
-    margin: 0 0 28px;
+    margin: 0 0 32px;
   }
 }
 
@@ -720,12 +720,12 @@ img {
   }
 
   .sheet-section {
-    padding-bottom: 24px;
+    padding-bottom: 32px;
   }
 
   .section-divider {
     gap: 10px;
-    margin-bottom: 24px;
+    margin-bottom: 28px;
   }
 
   .spec-row,
