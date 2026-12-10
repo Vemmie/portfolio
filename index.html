@@ -1,12 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Francis Truong: About me</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Francis Truong — Software Engineer</title>
+  <meta name="description" content="Francis Truong — Software Engineer focusing on distributed systems, AI infrastructure, and full-stack development.">
   <meta property="og:title" content="Francis Truong | Software Developer Portfolio">
   <meta property="og:description" content="View my latest projects, skills, and contact information.">
   <meta property="og:url" content="https://vemmie.github.io/">
@@ -15,416 +13,256 @@
   <link href="assets/img/apexicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,1900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <!-- Floating Wireframe Artifacts -->
+  <div class="wireframe-layer" aria-hidden="true">
+    <div class="wf-ring wf-ring-lg"></div>
+    <div class="wf-ring wf-ring-sm"></div>
+    <div class="wf-reticle"></div>
+    <div class="wf-node"></div>
+    <div class="wf-coord">37.33°N 121.88°W</div>
+  </div>
 
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  </head>
-
-<body class="index-page">
-
-  <header id="header" class="header dark-background d-flex flex-column justify-content-center">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="header-container d-flex flex-column align-items-start">
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-          <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-          <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="social-links text-center">
-        <a href="https://github.com/Vemmie" class="github"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/francisdtruong/" class="linkedin"><i class="bi bi-linkedin"></i></a>
+  <!-- Linux Console Header -->
+  <header class="console-bar">
+    <div class="console-inner">
+      <div class="console-top">
+        <span class="console-dots" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span class="console-title">francis@linux: ~</span>
       </div>
 
-    </div>
+      <div class="console-cmd-block">
+        <div class="console-cmd-line">
+          <span class="prompt">root@francis:~$</span>
+          <span class="cmd">ls</span>
+        </div>
+        <div class="ls-output" aria-label="Directory contents">
+          <a href="#about">about/</a>
+          <a href="#education">education/</a>
+          <a href="#stack">stack/</a>
+          <a href="#fun">fun/</a>
+          <a href="#contact">contact/</a>
+          <a href="https://docs.google.com/document/d/1GfA69LOWi8caiHccKZFJ_JEWkzvgBp06kRkWa_5iNSw/export?format=pdf"
+             target="_blank"
+             rel="noopener"
+             download="Francis_Truong_Resume.pdf">resume.pdf</a>
+        </div>
+      </div>
 
+      <div class="console-role-line">
+        <span class="prompt">root@francis:~$</span>
+        <span class="role-prefix">role</span>
+        <span class="role-typed" id="typedRole">Software Engineer</span><span class="block-cursor" aria-hidden="true"></span>
+      </div>
+    </div>
   </header>
 
-  <main class="main">
+  <div class="page-shell">
+    <!-- Sticky Left Identity Column -->
+    <aside class="sidebar">
+      <div class="identity">
+        <figure class="portrait-mount">
+          <div class="portrait-wrap">
+            <img src="./assets/img/pfp.jpg" alt="Francis Truong" class="portrait" data-fallback="FT">
+          </div>
+          <figcaption class="portrait-meta">
+            <span class="mono-data">ID: VEMMIE</span>
+            <span class="mono-data">SJC</span>
+          </figcaption>
+        </figure>
 
-    <section id="hero" class="hero section">
-
-      <div class="background-elements">
-        <div class="bg-circle circle-1"></div>
-        <div class="bg-circle circle-2"></div>
+        <h1 class="name">Francis Truong</h1>
+        <p class="role">Systems &amp; AI Infrastructure</p>
+        <p class="location">San Francisco Bay Area, CA · Open to Remote &amp; Relocation</p>
       </div>
 
-      <div class="hero-content">
+      <nav class="side-nav" aria-label="Section Navigation">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#stack" class="nav-link">Engineering Stack</a>
+        <a href="#fun" class="nav-link">Learning for Fun &amp; Hobbies</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
 
-        <div class="container">
-          <div class="row align-items-center">
+      <div class="sidebar-actions">
+        <a href="https://docs.google.com/document/d/1GfA69LOWi8caiHccKZFJ_JEWkzvgBp06kRkWa_5iNSw/export?format=pdf"
+           class="btn-primary"
+           target="_blank"
+           rel="noopener"
+           download="Francis_Truong_Resume.pdf">
+          Download Resume
+        </a>
 
-            <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
-              <div class="hero-text">
-                <h1>Francis Truong</h1>
-                <p class="lead"><span class="typed" data-typed-items="Software Engineer, Systems Engineer, Data Engineer"></span></p>
-                <p class="description">Dedicated to building performant distributed systems and scalable AI infrastructure pipelines, I enjoy bridging high-level abstractions with optimizations. 
-                  With a foundation in full-stack and cloud development, I’m currently specializing in <b>Computer Systems at Georgia Tech</b>, focusing on Systems and AI infrastructure. </p>
-
-                <div class="hero-actions">
-                  <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                  <a href="#about" class="btn btn-outline">About Me</a>
-                </div>
-
-                <div class="social-links">
-                  <a href="https://github.com/Vemmie" target="_blank"><i class="bi bi-github"></i></a>
-                  <a href="https://www.linkedin.com/in/francisdtruong/" target="_blank"><i class="bi bi-linkedin"></i></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
-              <div class="hero-visual">
-                <div class="profile-container">
-                  <div class="profile-background"></div>
-                  <img src="./assets/img/pfp.jpg" alt="Francis Truong" class="profile-image">
-                </div>
-              </div>
-            </div>
-
-          </div>
+        <div class="external-links">
+          <a href="https://github.com/Vemmie" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/francisdtruong/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:frankisthetruong@gmail.com">Email</a>
         </div>
       </div>
+    </aside>
 
-    </section><section id="about" class="about section scroll-fade">
+    <!-- Main Spec-Sheet Content Column -->
+    <main class="content">
+      <!-- About -->
+      <section id="about" class="sheet-section">
+        <h2 class="section-heading">About</h2>
+        <div class="prose">
+          <p>
+            I build distributed systems, data pipelines, and full-stack cloud applications.
+            Currently pursuing my <strong>M.S. in Computer Science at Georgia Tech</strong> after
+            graduating from Oregon State University, I focus on bridging high-level application
+            architecture with low-level systems performance.
+          </p>
+          <p>
+            Outside of engineering and graduate coursework, I spend my time lifting weights,
+            brewing tea, and tinkering with home infrastructure.
+          </p>
+        </div>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <dl class="meta-strip">
+          <div>
+            <dt>Focus</dt>
+            <dd>Computing Systems &amp; AI Infrastructure, Full-Stack &amp; Cloud</dd>
+          </div>
+          <div>
+            <dt>Availability</dt>
+            <dd>Seeking Software Engineering Roles</dd>
+          </div>
+        </dl>
+      </section>
 
-        <div class="row">
-          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="200">
-            <div class="profile-card">
-              <div class="profile-header">
-                <div class="profile-image">
-                  <img src="./assets/img/pfp2.jpg" alt="Profile Image" class="img-fluid">
-                </div>
-                <div class="profile-badge">
-                  <i class="bi bi-check-circle-fill"></i>
-                </div>
-              </div>
+      <!-- Education & Certifications -->
+      <section id="education" class="sheet-section">
+        <h2 class="section-heading">Education &amp; Certifications</h2>
 
-              <div class="profile-content">
-                <h3>Francis Truong</h3>
-                <p class="profession">Computer Science Student &amp; Full-Stack Developer</p>
-
-                <div class="contact-links">
-                  <a href="mailto:frankisthetruong@gmail.com" class="contact-item">
-                    <i class="bi bi-envelope"></i>
-                    frankisthetruong@gmail.com
-                  </a>
-                  <a href="tel:+14086097838" class="contact-item">
-                    <i class="bi bi-telephone"></i>
-                    +1 (408) 609-7838
-                  </a>
-                  <a href="#" class="contact-item">
-                    <i class="bi bi-geo-alt"></i>
-                    San Francisco Bay Area, CA
-                  </a>
-                </div>
-              </div>
+        <div class="spec-table">
+          <div class="spec-row">
+            <div class="spec-key">Georgia Tech</div>
+            <div class="spec-val">
+              <span>M.S. Computer Science</span>
+              <span class="mono-data">GPA 4.0</span>
             </div>
           </div>
 
-          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
-            <div class="about-content">
-              <div class="section-header">
-                <span class="badge-text">About me</span>
-                <h2>Leveraging Cloud and Full-Stack Technologies</h2>
-              </div>
+          <div class="spec-row">
+            <div class="spec-key">Oregon State University</div>
+            <div class="spec-val">
+              <span>B.S. Computer Science</span>
+              <span class="mono-data">GPA 4.0</span>
+            </div>
+          </div>
 
-              <div class="description">
-                <p>I'm a graduate student (MSCS) at Georgia Tech and graduated from Oregon State Unviersity. My experience encompasses knowledge of Full-Stack Web Development, Systems Programming, and Data Science.</p>
-
-                <p>My passion lies in developing scalable digital platforms, utilizing technologies from cloud technology. Outside of school and work, 
-                  I’m always curious and learning new things. I also think Rust is pretty cool. Some of my interest include fitness and tea making.</p>
-              </div>
-
-              <div class="details-grid">
-                <div class="detail-row">
-                  <div class="detail-item">
-                    <span class="detail-label">Georgia Tech</span>
-                    <span class="detail-value">M.S. Computer Science  |  GPA: 4.0 </span>
-                  </div>
-                  <div class="detail-item">
-                    <span class="detail-label">Oregon State University</span>
-                    <span class="detail-value">B.S. Computer Science  |  GPA: 4.0</span>
-                  </div>
-                </div>
-
-                <div class="detail-row">
-                  <div class="detail-item">
-                    <span class="detail-label">Certifications : </span>
-                    <span class="detail-value">• AWS Certified Cloud Practitioner (2025)</span>
-                    <span class="detail-value">• Codepath Foundations of AI Engineering</span>
-                  </div>
-                  <div class="detail-item">
-                    <span class="detail-label">Specialization : </span>
-                    <span class="detail-value">• Computing Systems & AI Infrastructure</span>
-                    <span class="detail-value">• Full-Stack & Cloud Infrastructure</span>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="skill-tags mt-4">
-                <h4 class="mb-3">Technical Expertise</h4>
-
-                <div class="mb-3">
-                  <h6 class="skill-heading mb-2">Systems & Languages</h6>
-                  <span class="badge bg-primary me-1 mb-1">C / C++</span>
-                  <span class="badge bg-primary me-1 mb-1">Go</span>
-                  <span class="badge bg-primary me-1 mb-1">Rust</span>
-                  <span class="badge bg-primary me-1 mb-1">Python</span>
-                  <span class="badge bg-primary me-1 mb-1">TypeScript</span>
-                </div>
-
-                <div class="mb-3">
-                  <h6 class="skill-heading mb-2">AI & Infrastructure</h6>
-                  <span class="badge bg-dark border border-secondary me-1 mb-1">Distributed Systems</span>
-                  <span class="badge bg-dark border border-secondary me-1 mb-1">gRPC</span>
-                  <span class="badge bg-dark border border-secondary me-1 mb-1">AWS / Azure</span>
-                  <span class="badge bg-dark border border-secondary me-1 mb-1">Qdrant</span>
-                  <span class="badge bg-dark border border-secondary me-1 mb-1">Docker</span>
-                </div>
-
-                <div class="mb-0">
-                  <h6 class="skill-heading mb-2">Full-Stack</h6>
-                  <span class="badge bg-secondary me-1 mb-1">React</span>
-                  <span class="badge bg-secondary me-1 mb-1">Angular</span>
-                  <span class="badge bg-secondary me-1 mb-1">Node.js</span>
-                  <span class="badge bg-secondary me-1 mb-1">Flask</span>
-                  <span class="badge bg-secondary me-1 mb-1">net/http</span>
-                  <span class="badge bg-secondary me-1 mb-1">MongoDB</span>
-                  <span class="badge bg-secondary me-1 mb-1">PostgreSQL</span>
-                </div>
-              </div>
-
-              <div class="cta-section mt-5">
-                <a href="https://docs.google.com/document/d/1GfA69LOWi8caiHccKZFJ_JEWkzvgBp06kRkWa_5iNSw/export?format=pdf" class="btn btn-primary" target="_blank" download="Francis_Truong_Resume.pdf">
-                  <i class="bi bi-download"></i>
-                  Download Latest Resume
-                </a>
-                <a href="#contact" class="btn btn-outline">
-                  <i class="bi bi-chat-dots"></i>
-                  Let's Talk
-                </a>
-              </div>
+          <div class="spec-row">
+            <div class="spec-key">Certifications</div>
+            <div class="spec-val spec-val-stack">
+              <span>AWS Certified Cloud Practitioner <span class="mono-data muted">(2025)</span></span>
+              <span>CodePath Foundations of AI Engineering</span>
             </div>
           </div>
         </div>
+      </section>
 
-      </div>
+      <!-- Engineering Stack -->
+      <section id="stack" class="sheet-section">
+        <h2 class="section-heading">Engineering Stack</h2>
 
-    </section><section id="contact" class="contact section scroll-fade">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>I am actively seeking opportunities for Software Engineering roles. Please use the form below to connect.</p>
-      </div><div class="container">
-
-        <div class="row g-4 g-lg-5">
-          <div class="col-lg-5">
-            <div class="info-box">
-              <h3>Contact Info</h3>
-              <p>I aim to respond to all professional inquiries within 24-48 hours. Let's discuss how my skills can benefit your team.</p>
-
-              <div class="info-item">
-                <div class="icon-box">
-                  <i class="bi bi-geo-alt"></i>
-                </div>
-                <div class="content">
-                  <h4>Location</h4>
-                  <p>San Francisco Bay Area, CA</p>
-                  <p>Open to Remote and Relocation</p>
-                </div>
-              </div>
-
-              <div class="info-item">
-                <div class="icon-box">
-                  <i class="bi bi-envelope"></i>
-                </div>
-                <div class="content">
-                  <h4>Email Address</h4>
-                  <p>frankisthetruong@gmail.com</p>
-                </div>
-              </div>
+        <div class="spec-table">
+          <div class="spec-row">
+            <div class="spec-key">Languages &amp; DBs</div>
+            <div class="spec-val">
+              Python, C/C++, TypeScript/JS, Go &middot; PostgreSQL, Snowflake, MongoDB, Qdrant
             </div>
           </div>
 
-          <div class="col-lg-7">
-            <div class="contact-form">
-              <h3>Send Me A Message</h3>
-              <p>I look forward to discussing my project experience and technical abilities.</p>
-
-              <form id="contactForm">
-                <div class="row gy-4">
-
-                  <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
-                  </div>
-
-                  <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-                  </div>
-
-                  <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-                  </div>
-
-                  <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-                  </div>
-
-                  <div class="col-12 text-center">
-                    <div id="formStatusMessage" class="my-3 text-center"></div>
-
-                    <button type="submit" class="btn">Send Message</button>
-                  </div>
-
-                </div>
-              </form>
-
+          <div class="spec-row">
+            <div class="spec-key">Frameworks &amp; Libraries</div>
+            <div class="spec-val">
+              Node.js, React, Angular, Flask, net/http, REST, gRPC, NumPy, Pandas, Scikit-learn
             </div>
           </div>
 
+          <div class="spec-row">
+            <div class="spec-key">Infra, Tools &amp; Testing</div>
+            <div class="spec-val">
+              Docker, Git, Linux, AWS, Azure, GCP, CI/CD, Unit &amp; Integration Testing
+            </div>
+          </div>
         </div>
+      </section>
 
-      </div>
+      <!-- Learning for Fun & Hobbies -->
+      <section id="fun" class="sheet-section">
+        <h2 class="section-heading">Learning for Fun &amp; Hobbies</h2>
 
-    </section></main>
+        <div class="spec-table">
+          <div class="spec-row">
+            <div class="spec-key">
+              Pi-hole over SSH
+              <span class="sub-key">Raspberry Pi &amp; Docker</span>
+            </div>
+            <div class="spec-val">
+              Deployed a self-hosted Pi-hole through SSH remote tunneling into a Raspberry Pi to block ads,
+              analytic trackers, and known malware sites using Docker and DNS filtering, with small
+              optimizations to keep memory usage low and reduce SD-card wear.
+            </div>
+          </div>
 
-  <footer id="footer" class="footer position-relative">
+          <div class="spec-row">
+            <div class="spec-key">
+              Rust
+              <span class="sub-key">Side Curiosity</span>
+            </div>
+            <div class="spec-val">
+              Picking up Rust for fun, its ownership model is pretty cool.
+            </div>
+          </div>
 
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits">
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
-    </div>
+          <div class="spec-row">
+            <div class="spec-key">Hobbies</div>
+            <div class="spec-val">
+              Cars &middot; Fitness &middot; Tea &middot; Photography &middot; Casual basketball watcher
+            </div>
+          </div>
+        </div>
+      </section>
 
-  </footer>
+      <!-- Contact -->
+      <section id="contact" class="sheet-section">
+        <h2 class="section-heading">Contact</h2>
+        <p class="contact-lead">
+          The fastest way to reach me is directly by email.
+        </p>
 
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+        <div class="contact-bar">
+          <a href="mailto:frankisthetruong@gmail.com" class="email-link mono-data">
+            frankisthetruong@gmail.com
+          </a>
+          <div class="contact-links">
+            <a href="https://github.com/Vemmie" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/francisdtruong/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://docs.google.com/document/d/1GfA69LOWi8caiHccKZFJ_JEWkzvgBp06kRkWa_5iNSw/export?format=pdf"
+               target="_blank"
+               rel="noopener"
+               download="Francis_Truong_Resume.pdf">Resume PDF</a>
+          </div>
+        </div>
+      </section>
 
-  <div id="preloader"></div>
+      <footer class="footer">
+        <span class="mono-data">&copy; <span id="year"></span> Francis Truong</span>
+        <span class="muted">San Jose, CA</span>
+      </footer>
+    </main>
+  </div>
 
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <script src="assets/js/main.js"></script>
-
-  <script>
-    // UPDATE: Use the Invoke URL without the resource path, as your method is on the root path (/)
-    const LAMBDA_ENDPOINT = "https://cmraxqfm65.execute-api.us-east-2.amazonaws.com/default/contact"; 
-
-    const form = document.getElementById('contactForm');
-    const statusMessage = document.getElementById('formStatusMessage');
-    const submitButton = form ? form.querySelector('button[type="submit"]') : null;
-
-    if (form && submitButton) {
-      form.addEventListener('submit', async function(e) {
-        e.preventDefault();
-        
-        // Clear previous messages and disable button
-        statusMessage.textContent = 'Sending message...';
-        statusMessage.className = 'my-3 text-center text-info';
-        submitButton.disabled = true;
-
-        // Get form data
-        const formData = new FormData(form);
-        const data = {};
-        for (let [key, value] of formData.entries()) {
-          data[key] = value;
-        }
-
-        try {
-          const response = await fetch(LAMBDA_ENDPOINT, {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json', 
-            },
-            // The body is sent as a JSON string to match what Lambda expects
-            body: JSON.stringify(data), 
-          });
-          
-          // CRITICAL: Ensure we read the body only if the status code is NOT 204 (No Content)
-          const responseBody = await response.json().catch(() => ({})); 
-
-          if (response.ok) {
-            // SUCCESS: Status is 200-299.
-            // This happens when API Key is correct AND Lambda successfully processed the mail.
-            statusMessage.textContent = 'Your message has been sent successfully! Thank you.';
-            statusMessage.className = 'my-3 text-center text-success';
-            form.reset(); // Clear the form
-          } else {
-            // FAILURE: Status is 4xx or 5xx.
-            let message = responseBody.message || responseBody.Message || 'Server error.';
-
-            if (response.status === 403) {
-                // If API Key is wrong or missing, API Gateway returns a 403.
-                message = "Submission blocked. The API Key is invalid or missing. (403)";
-            } else if (response.status === 429) {
-                // If the rate limit is hit.
-                message = "Submission failed: Too many requests. Please try again later. (429)";
-            }
-            
-            statusMessage.textContent = `Submission failed: ${message}`;
-            statusMessage.className = 'my-3 text-center text-danger';
-          }
-        } catch (error) {
-          // Network or CORS error (often due to wrong endpoint or CORS settings)
-          console.error('Network or fetch error:', error);
-          statusMessage.textContent = 'A network error occurred. Please check your console for details.';
-          statusMessage.className = 'my-3 text-center text-danger';
-        } finally {
-          submitButton.disabled = false; // Re-enable the button
-        }
-      });
-    }
-  </script>
-  <script>
-      document.addEventListener("DOMContentLoaded", function() {
-        const observerOptions = {
-          root: null,
-          threshold: 0.1, // Trigger when 10% of the section is visible
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-            } else {
-              // This line handles the "Fading Out" when you scroll away
-              entry.target.classList.remove('is-visible');
-            }
-          });
-        }, observerOptions);
-
-        // Apply to all elements with the .scroll-fade class
-        document.querySelectorAll('.scroll-fade').forEach((el) => {
-          observer.observe(el);
-        });
-      });
-    </script>
+  <script src="script.js"></script>
 </body>
-
 </html>
